@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KP Personalizados | Brindes Corporativos e Kits Empresariais Premium</title>
+    <meta name="description" content="A KP Personalizados atende empresas que buscam brindes corporativos, kits de onboarding e personalizados profissionais em escala com atendimento especializado.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            primary: 'var(--cor-02)',
+                            secondary: 'var(--cor-03)',
+                            accent: 'var(--cor-04)',
+                            dark: 'var(--cor-05)',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s infinite ease-in-out',
+                        'marquee': 'marquee 30s linear infinite',
+                    },
+                    keyframes: {
+                        float: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-10px)' } },
+                        marquee: { '0%': { transform: 'translateX(0%)' }, '100%': { transform: 'translateX(-50%)' } }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- KP Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-white text-slate-900 font-sans selection:bg-brand-secondary selection:text-brand-primary antialiased overflow-x-hidden">
+
+    <!-- ============ TOP ANNOUNCEMENT BAR ============ -->
+    <div class="top-ribbon border-b text-xs py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4 text-brand-dark/70">
+                <span><i class="fa-solid fa-clock text-brand-primary mr-1.5"></i>Segunda a Sexta — 08h às 18h</span>
+                <span class="hidden md:inline">|</span>
+                <span class="hidden md:inline"><i class="fa-solid fa-shield-halved text-brand-primary mr-1.5"></i>Atendimento Exclusivo B2B</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-brand-primary font-medium"><i class="fa-solid fa-bolt mr-1"></i> Orçamentos corporativos rápidos:</span>
+                <a href="#quote-form-section" class="text-brand-dark hover:text-brand-primary transition underline decoration-brand-secondary underline-offset-2">Solicitar via Formulário</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ MAIN HEADER ============ -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <img src="https://kpersonalizados.com.br/imagem/logo/logo.png" alt="KPersonalizados Logo" class="h-10 object-contain transition-all group-hover:scale-105">
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#solucoes" class="hover:text-brand-primary transition-colors">Aplicações Reais</a>
+                <a href="#diferenciais" class="hover:text-brand-primary transition-colors">Diferenciais</a>
+                <a href="#processo" class="hover:text-brand-primary transition-colors">Como Funciona</a>
+                <a href="#prova" class="hover:text-brand-primary transition-colors">Produção</a>
+                <a href="#faq" class="hover:text-brand-primary transition-colors">Dúvidas</a>
+            </nav>
+
+            <!-- CTA Header Buttons -->
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/5511996676018?text=Ol%C3%A1%2C+gostaria+de+um+or%C3%A7amento+de+brindes+personalizados+para+minha+empresa." target="_blank" class="hidden sm:flex items-center gap-2 text-slate-600 hover:text-brand-primary transition text-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                    <i class="fa-brands fa-whatsapp text-emerald-500 text-lg"></i>
+                    <span class="font-semibold text-xs text-slate-500">Atendimento Imediato</span>
+                </a>
+                <button onclick="openQuoteModal()" class="btn-gradient text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-lg transition-all">
+                    <i class="fa-solid fa-file-invoice-dollar mr-2"></i>Orçamento Rápido
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero-lilac relative min-h-[calc(100vh-5rem)] flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Lilac Gradient Background Elements -->
+        <div class="effect-orb effect-orb-left"></div>
+        <div class="effect-orb effect-orb-right"></div>
+        <div class="sparkle-field" aria-hidden="true"></div>
+
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <!-- Hero Left -->
+            <div class="lg:col-span-7 flex flex-col space-y-6">
+                <div class="inline-flex items-center gap-2 bg-purple-50 border border-purple-100 rounded-full px-4 py-1.5 w-fit">
+                    <span class="w-2 h-2 rounded-full bg-brand-secondary"></span>
+                    <span class="text-xs font-semibold tracking-wider text-brand-primary uppercase">Posicionamento Corporativo B2B</span>
+                </div>
+                <h1 class="hero-title font-display font-extrabold text-4xl sm:text-5xl xl:text-6xl text-slate-900 tracking-tight leading-[1.1]" aria-label="Brindes personalizados para empresas que querem fortalecer sua marca com organização e profissionalismo.">
+                    <span class="h1-word">Brindes</span>
+                    <span class="h1-word">personalizados</span>
+                    <span class="h1-word">para</span>
+                    <span class="h1-word">empresas</span>
+                    <span class="h1-word">que</span>
+                    <span class="h1-word">querem</span>
+                    <span class="h1-word">fortalecer</span>
+                    <span class="h1-word">sua</span>
+                    <span class="h1-word">marca</span>
+                    <span class="h1-word">com</span>
+                    <span class="h1-word text-brand-primary">organização</span>
+                    <span class="h1-word text-brand-primary">e</span>
+                    <span class="h1-word text-brand-primary">profissionalismo.</span>
+                </h1>
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    A KP Personalizados atende corporações que buscam brindes corporativos de alto padrão, kits empresariais sob medida e artigos de escritório profissionais para ações estratégicas e relacionamento.
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+                    <span class="flex items-center gap-2 text-xs text-slate-600 bg-slate-50 border border-slate-100 rounded-md py-2 px-3"><i class="fa-solid fa-gift text-brand-primary"></i> Eventos</span>
+                    <span class="flex items-center gap-2 text-xs text-slate-600 bg-slate-50 border border-slate-100 rounded-md py-2 px-3"><i class="fa-solid fa-user-plus text-brand-primary"></i> Onboarding</span>
+                    <span class="flex items-center gap-2 text-xs text-slate-600 bg-slate-50 border border-slate-100 rounded-md py-2 px-3"><i class="fa-solid fa-hard-hat text-brand-primary"></i> SIPAT</span>
+                    <span class="flex items-center gap-2 text-xs text-slate-600 bg-slate-50 border border-slate-100 rounded-md py-2 px-3"><i class="fa-solid fa-bullhorn text-brand-primary"></i> Ações Promocionais</span>
+                    <span class="flex items-center gap-2 text-xs text-slate-600 bg-slate-50 border border-slate-100 rounded-md py-2 px-3"><i class="fa-solid fa-handshake text-brand-primary"></i> Relacionamento</span>
+                    <span class="flex items-center gap-2 text-xs text-slate-600 bg-slate-50 border border-slate-100 rounded-md py-2 px-3"><i class="fa-solid fa-users text-brand-primary"></i> Campanhas Internas</span>
+                </div>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
+                    <button onclick="openQuoteModal()" class="btn-gradient px-8 py-4 rounded-xl text-white font-bold text-base flex items-center justify-center gap-3 transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-paper-plane"></i> Solicitar Atendimento Corporativo
+                    </button>
+                    <a href="#solucoes" class="px-8 py-4 rounded-xl bg-white border border-slate-200 text-slate-700 font-semibold text-center transition flex items-center justify-center gap-2 hover:bg-slate-50">
+                        Ver Aplicações Práticas <i class="fa-solid fa-arrow-down text-brand-primary text-sm"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Right: Product Image -->
+            <div class="lg:col-span-5 relative hero-visual-wrap" data-scroll-visual>
+                <div class="hero-product-orbit hero-product-orbit-a"></div>
+                <div class="hero-product-orbit hero-product-orbit-b"></div>
+                <div class="hero-product-frame">
+                    <img src="brindes.webp" alt="Brindes corporativos personalizados KP" class="hero-product-image" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=1200';">
+                    <div class="hero-product-badge hero-product-badge-top">
+                        <i class="fa-solid fa-sparkles"></i>
+                        <span>Kits personalizados</span>
+                    </div>
+                    <div class="hero-product-badge hero-product-badge-bottom">
+                        <i class="fa-solid fa-box-open"></i>
+                        <span>Produção em escala</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PAIN & SOLUTION BLOCK ============ -->
+    <section class="py-20 bg-purple-50/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-primary uppercase">Processo de Compra Facilitado</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 leading-tight">Sua empresa precisa de brindes organizados, com padrão profissional e atendimento rápido?</h2>
+                <div class="w-16 h-1 bg-brand-secondary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <!-- Column 1: The Pains -->
+                <div class="bg-white border border-red-100 rounded-2xl p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition-all group">
+                    <div class="absolute -top-3 left-8 bg-red-50 border border-red-200 rounded-full px-3 py-1 text-[10px] font-bold text-red-500 uppercase tracking-widest">Problema do Mercado</div>
+                    <div>
+                        <h3 class="font-display font-bold text-xl text-slate-800 mb-6 flex items-center gap-3"><span class="w-8 h-8 rounded-lg bg-red-50 flex items-center justify-center text-red-500"><i class="fa-solid fa-triangle-exclamation"></i></span>O que muitas empresas sofrem:</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3"><span class="text-red-400 mt-1"><i class="fa-solid fa-circle-xmark"></i></span><div><strong class="text-slate-700 block text-sm">Demora absurda no atendimento</strong><span class="text-slate-500 text-xs">Vendas lentas ou falta de retorno em orçamentos urgentes.</span></div></li>
+                            <li class="flex items-start gap-3"><span class="text-red-400 mt-1"><i class="fa-solid fa-circle-xmark"></i></span><div><strong class="text-slate-700 block text-sm">Dificuldade para organizar e faturar pedidos</strong><span class="text-slate-500 text-xs">Burocracia excessiva e falta de flexibilidade de faturamento comercial.</span></div></li>
+                            <li class="flex items-start gap-3"><span class="text-red-400 mt-1"><i class="fa-solid fa-circle-xmark"></i></span><div><strong class="text-slate-700 block text-sm">Falta de padrão nos produtos entregues</strong><span class="text-slate-500 text-xs">O brinde recebido não se parece em nada com o mockup virtual.</span></div></li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Column 2: The Solution -->
+                <div class="bg-white border border-purple-100 rounded-2xl p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition-all group">
+                    <div>
+                        <h3 class="font-display font-bold text-xl text-slate-800 mb-6 flex items-center gap-3"><span class="w-8 h-8 rounded-lg bg-purple-50 flex items-center justify-center text-brand-primary"><i class="fa-solid fa-circle-check"></i></span>Como estruturamos nossa operação:</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3"><span class="text-brand-primary mt-1"><i class="fa-solid fa-circle-check"></i></span><div><strong class="text-slate-700 block text-sm">Organização e Conformidade Fiscal</strong><span class="text-slate-500 text-xs">Processos limpos, faturamento direto para empresas e notas fiscais eletrônicas.</span></div></li>
+                            <li class="flex items-start gap-3"><span class="text-brand-primary mt-1"><i class="fa-solid fa-circle-check"></i></span><div><strong class="text-slate-700 block text-sm">Agilidade Excepcional</strong><span class="text-slate-500 text-xs">Orçamentos formatados enviados em minutos e cronograma de produção transparente.</span></div></li>
+                            <li class="flex items-start gap-3"><span class="text-brand-primary mt-1"><i class="fa-solid fa-circle-check"></i></span><div><strong class="text-slate-700 block text-sm">Personalização Profissional Rigorosa</strong><span class="text-slate-500 text-xs">Layouts virtuais antes da gravação final. Fidelidade total de cores e logo.</span></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ AUTHORITY & NUMBERS BLOCK ============ -->
+    <section class="py-20 bg-white border-y border-slate-100 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs font-bold tracking-widest text-brand-secondary uppercase"><i class="fa-solid fa-award mr-1.5"></i>Parceiro Estratégico da Sua Marca</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">Mais do que brindes.<br>Criamos soluções corporativas personalizadas.</h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">Entendemos que o brinde corporativo é o ponto de contato físico mais duradouro entre a sua marca e seus clientes. Oferecemos soluções alinhadas aos seus objetivos.</p>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs text-slate-600">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-chevron-right text-brand-primary"></i> Fortalecer a marca</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-chevron-right text-brand-primary"></i> Valorizar equipes</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-chevron-right text-brand-primary"></i> Criar experiências</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-chevron-right text-brand-primary"></i> Ações promocionais</li>
+                    </ul>
+                </div>
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="bg-purple-50 p-6 rounded-xl text-center shadow-sm flex flex-col justify-center"><div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mx-auto mb-3 text-brand-primary shadow-sm"><i class="fa-solid fa-truck-ramp-box text-base"></i></div><span class="spin-number font-display font-extrabold text-3xl text-slate-900 block">+250k</span><span class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold mt-1">Pedidos Entregues</span></div>
+                    <div class="bg-purple-50 p-6 rounded-xl text-center shadow-sm flex flex-col justify-center"><div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mx-auto mb-3 text-brand-primary shadow-sm"><i class="fa-solid fa-briefcase text-base"></i></div><span class="spin-number font-display font-extrabold text-3xl text-slate-900 block">+1.200</span><span class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold mt-1">Empresas Atendidas</span></div>
+                    <div class="bg-purple-50 p-6 rounded-xl text-center shadow-sm flex flex-col justify-center"><div class="w-10 h-10 rounded-full bg-white flex items-center justify-center mx-auto mb-3 text-brand-primary shadow-sm"><i class="fa-solid fa-calendar-days text-base"></i></div><span class="spin-number font-display font-extrabold text-3xl text-slate-900 block">+8 Anos</span><span class="text-[11px] text-slate-500 uppercase tracking-wider font-semibold mt-1">De Mercado</span></div>
+                </div>
+            </div>
+            <div class="mt-16 pt-10 border-t border-slate-100 text-center">
+                <span class="text-xs font-bold text-slate-400 uppercase tracking-[0.2em] block mb-6">Empresas que confiam na KP</span>
+                <div class="w-full overflow-hidden relative select-none">
+                    <div class="absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-white to-transparent z-10"></div>
+                    <div class="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-white to-transparent z-10"></div>
+                    <div class="flex gap-16 py-4 animate-marquee whitespace-nowrap min-w-max">
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-laptop-code text-brand-secondary/40 mr-2 text-lg"></i> TECH SOLUTIONS</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-coins text-brand-secondary/40 mr-2 text-lg"></i> BANCO DIGITAL</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-stethoscope text-brand-secondary/40 mr-2 text-lg"></i> HEALTHCARE GLOBAL</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-industry text-brand-secondary/40 mr-2 text-lg"></i> INDÚSTRIA S/A</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-gavel text-brand-secondary/40 mr-2 text-lg"></i> ADVOCACIA CORPORATIVA</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-graduation-cap text-brand-secondary/40 mr-2 text-lg"></i> CONSULTORIA B2B</div>
+                        <!-- Duplicates -->
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-laptop-code text-brand-secondary/40 mr-2 text-lg"></i> TECH SOLUTIONS</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-coins text-brand-secondary/40 mr-2 text-lg"></i> BANCO DIGITAL</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-stethoscope text-brand-secondary/40 mr-2 text-lg"></i> HEALTHCARE GLOBAL</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-industry text-brand-secondary/40 mr-2 text-lg"></i> INDÚSTRIA S/A</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-gavel text-brand-secondary/40 mr-2 text-lg"></i> ADVOCACIA CORPORATIVA</div>
+                        <div class="flex items-center gap-2 text-slate-400 font-display font-extrabold text-base tracking-widest"><i class="fa-solid fa-graduation-cap text-brand-secondary/40 mr-2 text-lg"></i> CONSULTORIA B2B</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ REAL APPLICATIONS ============ -->
+    <section id="solucoes" class="py-20 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-primary uppercase">Aplicações Reais em Destaque</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 leading-tight">Nossas Linhas de Atendimento Exclusivo</h2>
+                <div class="w-16 h-1 bg-brand-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden hover:shadow-lg transition-all flex flex-col h-full group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800" alt="Kits Onboarding Corporativo" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
+                        <span class="absolute top-3 left-3 bg-brand-primary text-white font-bold text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider">Mais Procurado</span>
+                    </div>
+                    <div class="p-6 flex flex-col justify-between flex-grow">
+                        <div><h3 class="font-display font-bold text-lg text-slate-900 mb-2">Kits Onboarding</h3><p class="text-xs text-slate-500 leading-relaxed">Kits personalizados sofisticados para receber novos colaboradores com uma apresentação institucional impecável.</p></div>
+                        <button onclick="openQuoteModalWithDetails('Kits Onboarding')" class="mt-5 w-full py-2 bg-white hover:bg-brand-primary hover:text-white border border-slate-200 hover:border-brand-primary text-slate-700 text-xs font-bold rounded-lg transition flex items-center justify-center gap-1.5">Cotar Onboarding <i class="fa-solid fa-arrow-right text-[10px]"></i></button>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden hover:shadow-lg transition-all flex flex-col h-full group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=800" alt="Brindes para Eventos e Convenções" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col justify-between flex-grow">
+                        <div><h3 class="font-display font-bold text-lg text-slate-900 mb-2">Eventos e Convenções</h3><p class="text-xs text-slate-500 leading-relaxed">Brindes e produtos personalizados para feiras comerciais, congressos e convenções corporativas.</p></div>
+                        <button onclick="openQuoteModalWithDetails('Eventos e Convenções')" class="mt-5 w-full py-2 bg-white hover:bg-brand-primary hover:text-white border border-slate-200 hover:border-brand-primary text-slate-700 text-xs font-bold rounded-lg transition flex items-center justify-center gap-1.5">Cotar Convenções <i class="fa-solid fa-arrow-right text-[10px]"></i></button>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden hover:shadow-lg transition-all flex flex-col h-full group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800" alt="Brindes para SIPAT e Campanhas Internas" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col justify-between flex-grow">
+                        <div><h3 class="font-display font-bold text-lg text-slate-900 mb-2">SIPAT e Campanhas</h3><p class="text-xs text-slate-500 leading-relaxed">Canecas, squeezes e blocos personalizados para campanhas de conscientização e endomarketing.</p></div>
+                        <button onclick="openQuoteModalWithDetails('SIPAT e Campanhas Internas')" class="mt-5 w-full py-2 bg-white hover:bg-brand-primary hover:text-white border border-slate-200 hover:border-brand-primary text-slate-700 text-xs font-bold rounded-lg transition flex items-center justify-center gap-1.5">Cotar SIPAT <i class="fa-solid fa-arrow-right text-[10px]"></i></button>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden hover:shadow-lg transition-all flex flex-col h-full group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?q=80&w=800" alt="Presentes Corporativos Especiais" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 flex flex-col justify-between flex-grow">
+                        <div><h3 class="font-display font-bold text-lg text-slate-900 mb-2">Presentes Corporativos</h3><p class="text-xs text-slate-500 leading-relaxed">Artigos sofisticados de couro, kits de escrita premium e eletrônicos para clientes e parceiros estratégicos.</p></div>
+                        <button onclick="openQuoteModalWithDetails('Presentes Corporativos')" class="mt-5 w-full py-2 bg-white hover:bg-brand-primary hover:text-white border border-slate-200 hover:border-brand-primary text-slate-700 text-xs font-bold rounded-lg transition flex items-center justify-center gap-1.5">Cotar Presentes <i class="fa-solid fa-arrow-right text-[10px]"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ DIFFERENTIAL BLOCK ============ -->
+    <section id="diferenciais" class="py-20 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-primary uppercase">Qualidade e Compromisso</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 leading-tight">Por que empresas exigentes escolhem a KP?</h2>
+                <div class="w-16 h-1 bg-brand-secondary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white border border-slate-100 p-8 rounded-xl shadow-sm hover:shadow-md transition flex items-start gap-4"><div class="w-12 h-12 rounded-lg bg-purple-50 flex items-center justify-center text-brand-primary text-xl flex-shrink-0"><i class="fa-solid fa-comments"></i></div><div><h3 class="font-display font-bold text-base text-slate-800 mb-1">Atendimento Consultivo</h3><p class="text-xs text-slate-500 leading-relaxed">Não somos apenas tiradores de pedido. Recomendamos os melhores itens para o seu objetivo.</p></div></div>
+                <div class="bg-white border border-slate-100 p-8 rounded-xl shadow-sm hover:shadow-md transition flex items-start gap-4"><div class="w-12 h-12 rounded-lg bg-purple-50 flex items-center justify-center text-brand-primary text-xl flex-shrink-0"><i class="fa-solid fa-sitemap"></i></div><div><h3 class="font-display font-bold text-base text-slate-800 mb-1">Produção Organizada</h3><p class="text-xs text-slate-500 leading-relaxed">Controle de qualidade rigoroso e padronização visual em cada item produzido.</p></div></div>
+                <div class="bg-white border border-slate-100 p-8 rounded-xl shadow-sm hover:shadow-md transition flex items-start gap-4"><div class="w-12 h-12 rounded-lg bg-purple-50 flex items-center justify-center text-brand-primary text-xl flex-shrink-0"><i class="fa-solid fa-cubes"></i></div><div><h3 class="font-display font-bold text-base text-slate-800 mb-1">Escala Garantida</h3><p class="text-xs text-slate-500 leading-relaxed">Estrutura preparada para atender desde pequenos lotes até grandes demandas nacionais.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FLOWLINE PROCESS BLOCK ============ -->
+    <section id="processo" class="flowline-section py-24 bg-white relative overflow-hidden" data-flowline>
+        <div class="flow-bg-dot flow-bg-dot-a"></div>
+        <div class="flow-bg-dot flow-bg-dot-b"></div>
+        <div class="flow-bg-grid"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-widest text-brand-primary uppercase">Operação KP em fluxo</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 leading-tight">Como a operação acontece do pedido até a entrega?</h2>
+                <p class="text-slate-500 text-sm sm:text-base mt-4">Um fluxo organizado para reduzir ruído, acelerar aprovação e manter controle em cada etapa do pedido corporativo.</p>
+                <div class="w-16 h-1 bg-brand-secondary mx-auto mt-5 rounded-full"></div>
+            </div>
+
+            <div class="flow-canvas" aria-label="Fluxo operacional KP Personalizados">
+                <svg class="flow-lines" viewBox="0 0 980 620" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="flow-path flow-path-main" pathLength="1" d="M490 62 V146 C490 172 468 194 442 194 H205 C180 194 160 214 160 239 V285" />
+                    <path class="flow-path" pathLength="1" d="M442 194 H720 C746 194 768 216 768 242 V286" />
+                    <path class="flow-path" pathLength="1" d="M160 344 V402 C160 430 182 452 210 452 H490" />
+                    <path class="flow-path" pathLength="1" d="M768 344 V402 C768 430 746 452 718 452 H490" />
+                    <path class="flow-path flow-path-final" pathLength="1" d="M490 452 V540" />
+                </svg>
+
+                <article class="flow-card flow-card-trigger" data-flow-card>
+                    <div class="flow-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div>
+                        <p class="flow-eyebrow">trigger</p>
+                        <h3>Nova solicitação B2B</h3>
+                        <span>WhatsApp ou formulário</span>
+                    </div>
+                </article>
+
+                <article class="flow-card flow-card-branch" data-flow-card>
+                    <div class="flow-icon"><i class="fa-solid fa-code-branch"></i></div>
+                    <div>
+                        <p class="flow-eyebrow">branch-1</p>
+                        <h3>Checklist comercial</h3>
+                        <span>Produto, quantidade, prazo, arte e CNPJ</span>
+                    </div>
+                    <small class="flow-tag">OK?</small>
+                </article>
+
+                <article class="flow-card flow-card-sales" data-flow-card>
+                    <div class="flow-icon"><i class="fa-solid fa-headset"></i></div>
+                    <div>
+                        <p class="flow-eyebrow">sales-1</p>
+                        <h3>Atendimento consultivo</h3>
+                        <span>Opções ideais para orçamento e objetivo</span>
+                    </div>
+                </article>
+
+                <article class="flow-card flow-card-crm" data-flow-card>
+                    <div class="flow-icon"><i class="fa-solid fa-file-invoice"></i></div>
+                    <div>
+                        <p class="flow-eyebrow">crm-2</p>
+                        <h3>Proposta e mockup</h3>
+                        <span>Cotação formal + layout virtual</span>
+                    </div>
+                </article>
+
+                <article class="flow-card flow-card-production" data-flow-card>
+                    <div class="flow-icon"><i class="fa-solid fa-industry"></i></div>
+                    <div>
+                        <p class="flow-eyebrow">factory-3</p>
+                        <h3>Produção controlada</h3>
+                        <span>Gravação, montagem, conferência e embalagem</span>
+                    </div>
+                </article>
+
+                <article class="flow-card flow-card-delivery" data-flow-card>
+                    <div class="flow-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div>
+                        <p class="flow-eyebrow">delivery-4</p>
+                        <h3>Entrega acompanhada</h3>
+                        <span>Despacho, rastreio e finalização comercial</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ VISUAL PROOF ============ -->
+    <section id="prova" class="py-20 bg-purple-50/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-primary uppercase">Qualidade Visível</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2 leading-tight">Produção real. Pedidos reais. Empresas reais.</h2>
+                <p class="text-slate-500 text-sm mt-3">Nos orgulhamos de cada caixa que sai de nossa fábrica.</p>
+                <div class="w-16 h-1 bg-brand-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800" alt="Produção" class="w-full h-full object-cover"></div>
+                <div class="aspect-square bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm"><img src="https://images.unsplash.com/photo-1530026405186-ed1ea0ac7a63?q=80&w=800" alt="Personalização" class="w-full h-full object-cover"></div>
+                <div class="aspect-square bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=800" alt="Kits" class="w-full h-full object-cover"></div>
+                <div class="aspect-square bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800" alt="Expedição" class="w-full h-full object-cover"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ BLOCK ============ -->
+    <section id="faq" class="py-20 bg-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold tracking-widest text-brand-primary uppercase">Perguntas Frequentes</span>
+                <h2 class="font-display font-extrabold text-3xl text-slate-900 mt-2 leading-tight">Dúvidas Frequentes</h2>
+                <div class="w-12 h-1 bg-brand-secondary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden"><button onclick="toggleFaq(1)" class="w-full p-6 text-left flex justify-between items-center text-slate-800 font-bold"><span class="text-base">Vocês atendem apenas empresas?</span><span id="faq-icon-1" class="text-brand-primary"><i class="fa-solid fa-plus"></i></span></button><div id="faq-ans-1" class="max-h-0 overflow-hidden transition-all duration-300"><div class="p-6 pt-0 text-sm text-slate-500">Sim, nossa estrutura é focada no atendimento B2B, com faturamento corporativo e nota fiscal eletrônica.</div></div></div>
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden"><button onclick="toggleFaq(2)" class="w-full p-6 text-left flex justify-between items-center text-slate-800 font-bold"><span class="text-base">Trabalham com grandes volumes?</span><span id="faq-icon-2" class="text-brand-primary"><i class="fa-solid fa-plus"></i></span></button><div id="faq-ans-2" class="max-h-0 overflow-hidden transition-all duration-300"><div class="p-6 pt-0 text-sm text-slate-500">Sim. Contamos com parque fabril preparado para escala e rapidez em grandes demandas.</div></div></div>
+                <div class="bg-slate-50 border border-slate-100 rounded-xl overflow-hidden"><button onclick="toggleFaq(3)" class="w-full p-6 text-left flex justify-between items-center text-slate-800 font-bold"><span class="text-base">Fazem orçamento personalizado?</span><span id="faq-icon-3" class="text-brand-primary"><i class="fa-solid fa-plus"></i></span></button><div id="faq-ans-3" class="max-h-0 overflow-hidden transition-all duration-300"><div class="p-6 pt-0 text-sm text-slate-500">Sim, cada projeto é único. Criamos mockups visuais gratuitos para sua aprovação.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section id="quote-form-section" class="py-20 bg-gradient-to-b from-white to-purple-50 relative overflow-hidden">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mb-3">Solicite um orçamento para sua empresa</h2>
+            <p class="text-slate-600 mb-10">Receba um atendimento comercial exclusivo e rápido.</p>
+            <div class="bg-white border border-slate-100 p-8 rounded-2xl shadow-xl text-left">
+                <form id="final-quote-form" onsubmit="handleFormSubmit(event, 'final-quote-form')" class="space-y-4">
+                    <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Seu Nome *</label><input type="text" name="client_name" required placeholder="Ex: Roberto Silva" class="bg-white border border-slate-200 rounded-lg py-3 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Empresa *</label><input type="text" name="company_name" required placeholder="Ex: Empresa S/A" class="bg-white border border-slate-200 rounded-lg py-3 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"></div>
+                        <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">WhatsApp *</label><input type="tel" name="whatsapp_num" required placeholder="(11) 99999-9999" oninput="maskPhone(this)" class="bg-white border border-slate-200 rounded-lg py-3 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"></div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Produto</label><select name="product_interest" class="bg-white border border-slate-200 rounded-lg py-3 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"><option value="Kits Onboarding Completos">Kits Onboarding</option><option value="Brindes para Eventos e Convenções">Eventos e Convenções</option><option value="SIPAT / Campanhas Internas">SIPAT e Campanhas</option><option value="Presentes Corporativos Especiais">Presentes Corporativos</option><option value="Brindes Diversos Personalizados">Outros Brindes</option></select></div>
+                        <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Quantidade</label><select name="quantity_est" class="bg-white border border-slate-200 rounded-lg py-3 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"><option value="Até 50 unidades">Até 50 unidades</option><option value="50 a 200 unidades">50 a 200 unidades</option><option value="200 a 500 unidades">200 a 500 unidades</option><option value="Acima de 500 unidades">Acima de 500 unidades</option></select></div>
+                    </div>
+                    <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Observações</label><textarea name="extra_details" rows="2" placeholder="Detalhes adicionais..." class="bg-white border border-slate-200 rounded-lg py-3 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors resize-none"></textarea></div>
+                    <button type="submit" class="btn-gradient w-full py-4 text-white font-bold rounded-xl transition flex items-center justify-center gap-2"><i class="fa-brands fa-whatsapp text-lg"></i> Falar com Especialista no WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-white border-t border-slate-100 py-12 text-xs text-slate-500 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-4">
+                <div class="flex items-center gap-2"><img src="https://kpersonalizados.com.br/imagem/logo/logo.png" alt="Logo" class="h-8"><span class="font-display font-black text-base tracking-wider text-slate-900">KP<span class="text-brand-primary font-light"> PERSONALIZADOS</span></span></div>
+                <p class="text-slate-500 max-w-xs leading-relaxed">Mais organização, mais profissionalismo e uma estrutura preparada para empresas que desejam fortalecer sua marca.</p>
+                <div class="flex items-center gap-3 text-slate-400 text-base"><a href="https://wa.me/5511996676018" class="hover:text-brand-primary transition"><i class="fa-brands fa-whatsapp"></i></a><a href="#" class="hover:text-brand-primary transition"><i class="fa-brands fa-instagram"></i></a><a href="#" class="hover:text-brand-primary transition"><i class="fa-brands fa-linkedin"></i></a></div>
+            </div>
+            <div class="space-y-2">
+                <h4 class="font-bold text-slate-900 text-xs tracking-wider uppercase mb-3">Atendimento</h4>
+                <p class="text-slate-500"><i class="fa-solid fa-envelope mr-2 text-brand-primary/70"></i> vendas@kellypinheiro.com.br</p>
+                <p class="text-slate-500"><i class="fa-brands fa-whatsapp mr-2 text-brand-primary/70"></i> (11) 99667-6018</p>
+                <p class="text-slate-500"><i class="fa-solid fa-location-dot mr-2 text-brand-primary/70"></i> São Paulo — SP</p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="font-bold text-slate-900 text-xs tracking-wider uppercase mb-3 font-display">Segurança</h4>
+                <p class="text-slate-500"><i class="fa-solid fa-circle-check text-brand-primary mr-1.5"></i> Faturamento B2B</p>
+                <p class="text-slate-500"><i class="fa-solid fa-circle-check text-brand-primary mr-1.5"></i> Amostras Virtuais</p>
+                <p class="text-slate-500"><i class="fa-solid fa-circle-check text-brand-primary mr-1.5"></i> NF-e Inclusa</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-slate-100 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+            <p>&copy; <span id="current-year">2026</span> KP Personalizados. Todos os direitos reservados.</p>
+            <p class="text-slate-400">Desenvolvido com sofisticação profissional.</p>
+        </div>
+    </footer>
+
+    <!-- ============ QUOTE MODAL ============ -->
+    <div id="quote-modal" class="fixed inset-0 z-50 overflow-y-auto hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
+            <div onclick="closeQuoteModal()" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm transition-opacity" aria-hidden="true"></div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-white border border-slate-100 rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full relative">
+                <button onclick="closeQuoteModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-200 transition focus:outline-none"><i class="fa-solid fa-xmark text-lg"></i></button>
+                <div class="p-6 sm:p-8">
+                    <div class="flex items-center gap-3 border-b border-slate-100 pb-4 mb-6"><div class="w-10 h-10 rounded-lg bg-purple-50 flex items-center justify-center text-brand-primary text-lg"><i class="fa-solid fa-file-invoice-dollar"></i></div><div><h3 class="font-display font-bold text-lg text-slate-900">Solicitar Atendimento</h3><p class="text-xs text-slate-500">Fale conosco via WhatsApp</p></div></div>
+                    <form id="modal-quote-form" onsubmit="handleFormSubmit(event, 'modal-quote-form')" class="space-y-4">
+                        <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Nome *</label><input type="text" name="client_name" required placeholder="Ex: Roberto Silva" class="bg-slate-50 border border-slate-200 rounded-lg py-2.5 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Empresa *</label><input type="text" name="company_name" required placeholder="Ex: Sua Empresa" class="bg-slate-50 border border-slate-200 rounded-lg py-2.5 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"></div>
+                            <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">WhatsApp *</label><input type="tel" name="whatsapp_num" required placeholder="(11) 99999-9999" oninput="maskPhone(this)" class="bg-slate-50 border border-slate-200 rounded-lg py-2.5 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"></div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Produto</label><select id="modal-product-select" name="product_interest" class="bg-slate-50 border border-slate-200 rounded-lg py-2.5 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"><option value="Kits Onboarding Completos">Kits Onboarding Completos</option><option value="Brindes para Eventos e Convenções">Eventos e Convenções</option><option value="SIPAT / Campanhas de Endomarketing">SIPAT e Campanhas</option><option value="Presentes Corporativos Especiais">Presentes Corporativos</option><option value="Brindes Personalizados Diversos">Outros Brindes</option></select></div>
+                            <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Quantidade</label><select name="quantity_est" class="bg-slate-50 border border-slate-200 rounded-lg py-2.5 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors"><option value="Até 50 unidades">Até 50 unidades</option><option value="50 a 200 unidades">50 a 200 unidades</option><option value="200 a 500 unidades">200 a 500 unidades</option><option value="Acima de 500 unidades">Acima de 500 unidades</option></select></div>
+                        </div>
+                        <div><label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Observações</label><textarea name="extra_details" rows="2" placeholder="Detalhes..." class="bg-slate-50 border border-slate-200 rounded-lg py-2.5 px-4 w-full text-sm focus:outline-none focus:border-brand-primary transition-colors resize-none"></textarea></div>
+                        <button type="submit" class="btn-gradient w-full py-3 text-white font-bold rounded-xl transition flex items-center justify-center gap-2"><i class="fa-brands fa-whatsapp text-lg"></i> Falar com Especialista</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ FLOATING WHATSAPP ============ -->
+    <a href="https://wa.me/5511996676018?text=Ol%C3%A1%2C+gostaria+de+um+or%C3%A7amento+de+brindes+personalizados+para+minha+empresa." target="_blank" class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-emerald-500 hover:bg-emerald-400 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group">
+        <span class="absolute right-16 bg-slate-900 border border-slate-800 text-slate-100 text-[10px] font-bold px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-all pointer-events-none shadow-md">Atendimento Online KP <span class="text-emerald-400 font-bold ml-1">●</span></span>
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- ============ SCRIPTS ============ -->
+    <script src="js/scripts.js" defer></script>
+    <script src="js/motion-effects.js" defer></script>
+</body>
+</html>
